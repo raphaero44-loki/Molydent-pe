@@ -1,6 +1,21 @@
 <!DOCTYPE html>
 
-<html lang="es" data-version="15"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#07172a" name="theme-color"/><meta content="Molydent Centro Dental General en Lima. Información sobre evaluación odontológica, prevención y tratamientos para una salud oral con un plan claro." name="description"/><meta content="index,follow" name="robots"/><title>Molydent.pe | Centro Dental General en Lima</title>
+<html lang="es" data-version="15"><head><meta charset="utf-8"/>
+<script>
+/* Keep shared links clean without changing navigation or unrelated parameters. */
+(function () {
+  try {
+    var url = new URL(window.location.href);
+    var values = url.searchParams.getAll('utm_source');
+    if (values.some(function (value) { return /^(?:https?:\/\/)?(?:www\.)?chatgpt(?:\.com)?\/?$/i.test(value); })) {
+      url.searchParams.delete('utm_source');
+      values.filter(function (value) { return !/^(?:https?:\/\/)?(?:www\.)?chatgpt(?:\.com)?\/?$/i.test(value); }).forEach(function (value) { url.searchParams.append('utm_source', value); });
+      window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash);
+    }
+  } catch (error) { /* The site must still load if URL cleanup is unavailable. */ }
+})();
+</script>
+<meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#07172a" name="theme-color"/><meta content="Molydent Centro Dental General en Lima. Información sobre evaluación odontológica, prevención y tratamientos para una salud oral con un plan claro." name="description"/><meta content="index,follow" name="robots"/><title>Molydent.pe | Centro Dental General en Lima</title>
 <link rel="canonical" href="https://molydent.pages.dev/"/>
 <link rel="icon" type="image/webp" sizes="720x720" href="https://molydent.pages.dev/favicon-molydent.webp"/>
 <link rel="apple-touch-icon" href="https://molydent.pages.dev/logo-molydent.png"/>
